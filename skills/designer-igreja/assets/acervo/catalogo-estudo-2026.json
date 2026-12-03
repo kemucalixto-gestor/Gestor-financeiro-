@@ -1,0 +1,724 @@
+[
+  {
+    "arquivo": "2022-03_molde-banners.psd",
+    "w": 960,
+    "h": 510,
+    "formato": "LED/paisagem",
+    "luminancia": 0.166,
+    "contraste": 0.118,
+    "saturacao": 0.754,
+    "temperatura": 0.189,
+    "grao": 1.14,
+    "profundidade_fundo": 18.1,
+    "vinheta": 0.097,
+    "tom": "escuro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#0B0300",
+        "peso": 0.23
+      },
+      {
+        "cor": "#4E3014",
+        "peso": 0.211
+      },
+      {
+        "cor": "#613C1B",
+        "peso": 0.182
+      },
+      {
+        "cor": "#41220A",
+        "peso": 0.15
+      },
+      {
+        "cor": "#2D1607",
+        "peso": 0.135
+      },
+      {
+        "cor": "#7E542D",
+        "peso": 0.091
+      }
+    ],
+    "psd_tamanho": [
+      960,
+      510
+    ],
+    "camadas": [
+      {
+        "nome": "Camada 0",
+        "tipo": "pixel",
+        "w": 960,
+        "h": 510,
+        "visivel": true,
+        "blend": "normal"
+      },
+      {
+        "nome": "40% de OPACIDADE",
+        "tipo": "pixel",
+        "w": 962,
+        "h": 568,
+        "visivel": true,
+        "blend": "normal"
+      },
+      {
+        "nome": "LOGO",
+        "tipo": "pixel",
+        "w": 100,
+        "h": 86,
+        "visivel": true,
+        "blend": "normal"
+      },
+      {
+        "nome": "LETRA 1",
+        "tipo": "type",
+        "w": 255,
+        "h": 47,
+        "visivel": true,
+        "blend": "normal"
+      },
+      {
+        "nome": "Letra 2",
+        "tipo": "type",
+        "w": 116,
+        "h": 31,
+        "visivel": true,
+        "blend": "normal"
+      }
+    ],
+    "fundos_exportados": [
+      "2022-03_molde-banners__00_camada-0.png",
+      "2022-03_molde-banners__01_40-de-opacidade.png"
+    ],
+    "ano": "2022",
+    "mes": "03",
+    "serie": "molde-banners.psd"
+  },
+  {
+    "arquivo": "2026-03_conexao-jovens_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.438,
+    "contraste": 0.337,
+    "saturacao": 0.437,
+    "temperatura": 0.064,
+    "grao": 9.93,
+    "profundidade_fundo": 28.7,
+    "vinheta": 0.113,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#152652",
+        "peso": 0.262
+      },
+      {
+        "cor": "#F4F4F4",
+        "peso": 0.207
+      },
+      {
+        "cor": "#071B4B",
+        "peso": 0.19
+      },
+      {
+        "cor": "#EDDF6F",
+        "peso": 0.126
+      },
+      {
+        "cor": "#8F8567",
+        "peso": 0.113
+      },
+      {
+        "cor": "#B3154F",
+        "peso": 0.101
+      }
+    ],
+    "ano": "2026",
+    "mes": "03",
+    "serie": "conexao-jovens"
+  },
+  {
+    "arquivo": "2026-03_dia-esposa-pastor_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.527,
+    "contraste": 0.201,
+    "saturacao": 0.537,
+    "temperatura": 0.444,
+    "grao": 4.39,
+    "profundidade_fundo": 30.6,
+    "vinheta": -0.023,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#F67D6C",
+        "peso": 0.261
+      },
+      {
+        "cor": "#F07666",
+        "peso": 0.229
+      },
+      {
+        "cor": "#F14B5A",
+        "peso": 0.164
+      },
+      {
+        "cor": "#F48978",
+        "peso": 0.144
+      },
+      {
+        "cor": "#982E42",
+        "peso": 0.108
+      },
+      {
+        "cor": "#F6CEC9",
+        "peso": 0.095
+      }
+    ],
+    "ano": "2026",
+    "mes": "03",
+    "serie": "dia-esposa-pastor"
+  },
+  {
+    "arquivo": "2026-03_quartas-profeticas-mar_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.464,
+    "contraste": 0.334,
+    "saturacao": 0.471,
+    "temperatura": 0.207,
+    "grao": 6.95,
+    "profundidade_fundo": 71.0,
+    "vinheta": -0.185,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#26120A",
+        "peso": 0.248
+      },
+      {
+        "cor": "#D29177",
+        "peso": 0.186
+      },
+      {
+        "cor": "#FDECE5",
+        "peso": 0.172
+      },
+      {
+        "cor": "#422318",
+        "peso": 0.14
+      },
+      {
+        "cor": "#7B4331",
+        "peso": 0.134
+      },
+      {
+        "cor": "#FADCD0",
+        "peso": 0.12
+      }
+    ],
+    "ano": "2026",
+    "mes": "03",
+    "serie": "quartas-profeticas-mar"
+  },
+  {
+    "arquivo": "2026-03_rede-de-homens_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.301,
+    "contraste": 0.233,
+    "saturacao": 0.652,
+    "temperatura": -0.249,
+    "grao": 6.26,
+    "profundidade_fundo": 36.0,
+    "vinheta": 0.029,
+    "tom": "escuro",
+    "clima_cor": "frio",
+    "dominantes": [
+      {
+        "cor": "#031534",
+        "peso": 0.227
+      },
+      {
+        "cor": "#385381",
+        "peso": 0.217
+      },
+      {
+        "cor": "#5E7FAD",
+        "peso": 0.165
+      },
+      {
+        "cor": "#0B274F",
+        "peso": 0.15
+      },
+      {
+        "cor": "#1A3865",
+        "peso": 0.149
+      },
+      {
+        "cor": "#B8C9DF",
+        "peso": 0.092
+      }
+    ],
+    "ano": "2026",
+    "mes": "03",
+    "serie": "rede-de-homens"
+  },
+  {
+    "arquivo": "2026-03_sonhos-lancamento_STORIES.png",
+    "w": 1080,
+    "h": 1920,
+    "formato": "stories",
+    "luminancia": 0.376,
+    "contraste": 0.152,
+    "saturacao": 0.725,
+    "temperatura": 0.388,
+    "grao": 4.11,
+    "profundidade_fundo": 23.4,
+    "vinheta": 0.114,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#773A0B",
+        "peso": 0.216
+      },
+      {
+        "cor": "#9A5A2E",
+        "peso": 0.207
+      },
+      {
+        "cor": "#AC7049",
+        "peso": 0.204
+      },
+      {
+        "cor": "#69340B",
+        "peso": 0.149
+      },
+      {
+        "cor": "#844618",
+        "peso": 0.149
+      },
+      {
+        "cor": "#CEA183",
+        "peso": 0.075
+      }
+    ],
+    "ano": "2026",
+    "mes": "03",
+    "serie": "sonhos-lancamento"
+  },
+  {
+    "arquivo": "2026-04_conviver_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.589,
+    "contraste": 0.272,
+    "saturacao": 0.674,
+    "temperatura": 0.585,
+    "grao": 8.05,
+    "profundidade_fundo": 38.3,
+    "vinheta": -0.498,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#FBB13F",
+        "peso": 0.297
+      },
+      {
+        "cor": "#FFCA5E",
+        "peso": 0.261
+      },
+      {
+        "cor": "#671C18",
+        "peso": 0.176
+      },
+      {
+        "cor": "#EB8635",
+        "peso": 0.153
+      },
+      {
+        "cor": "#FED374",
+        "peso": 0.059
+      },
+      {
+        "cor": "#FFBA43",
+        "peso": 0.052
+      }
+    ],
+    "ano": "2026",
+    "mes": "04",
+    "serie": "conviver"
+  },
+  {
+    "arquivo": "2026-04_manha-com-deus-abr_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.299,
+    "contraste": 0.27,
+    "saturacao": 0.471,
+    "temperatura": 0.178,
+    "grao": 7.6,
+    "profundidade_fundo": 42.3,
+    "vinheta": 0.421,
+    "tom": "escuro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#0C0605",
+        "peso": 0.228
+      },
+      {
+        "cor": "#80493C",
+        "peso": 0.182
+      },
+      {
+        "cor": "#281613",
+        "peso": 0.175
+      },
+      {
+        "cor": "#D48B76",
+        "peso": 0.153
+      },
+      {
+        "cor": "#4A2016",
+        "peso": 0.144
+      },
+      {
+        "cor": "#EBC6BC",
+        "peso": 0.118
+      }
+    ],
+    "ano": "2026",
+    "mes": "04",
+    "serie": "manha-com-deus-abr"
+  },
+  {
+    "arquivo": "2026-05_conferencia-sonhos_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.405,
+    "contraste": 0.2,
+    "saturacao": 0.554,
+    "temperatura": 0.291,
+    "grao": 5.97,
+    "profundidade_fundo": 19.4,
+    "vinheta": 0.069,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#7A472B",
+        "peso": 0.287
+      },
+      {
+        "cor": "#975D3D",
+        "peso": 0.22
+      },
+      {
+        "cor": "#BC8263",
+        "peso": 0.151
+      },
+      {
+        "cor": "#7A3D21",
+        "peso": 0.121
+      },
+      {
+        "cor": "#543221",
+        "peso": 0.115
+      },
+      {
+        "cor": "#EDCBB7",
+        "peso": 0.106
+      }
+    ],
+    "ano": "2026",
+    "mes": "05",
+    "serie": "conferencia-sonhos"
+  },
+  {
+    "arquivo": "2026_40-dias-ceus-abertos_STORIES.png",
+    "w": 1080,
+    "h": 1920,
+    "formato": "stories",
+    "luminancia": 0.738,
+    "contraste": 0.176,
+    "saturacao": 0.31,
+    "temperatura": 0.228,
+    "grao": 4.11,
+    "profundidade_fundo": 21.0,
+    "vinheta": -0.129,
+    "tom": "claro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#DECEBB",
+        "peso": 0.198
+      },
+      {
+        "cor": "#F0B787",
+        "peso": 0.189
+      },
+      {
+        "cor": "#E8DFCC",
+        "peso": 0.179
+      },
+      {
+        "cor": "#A57260",
+        "peso": 0.158
+      },
+      {
+        "cor": "#F1DF9F",
+        "peso": 0.147
+      },
+      {
+        "cor": "#CEBBA5",
+        "peso": 0.128
+      }
+    ]
+  },
+  {
+    "arquivo": "2026_codigo-crescimento_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.255,
+    "contraste": 0.232,
+    "saturacao": 0.709,
+    "temperatura": -0.22,
+    "grao": 5.81,
+    "profundidade_fundo": 31.3,
+    "vinheta": 0.141,
+    "tom": "escuro",
+    "clima_cor": "frio",
+    "dominantes": [
+      {
+        "cor": "#011738",
+        "peso": 0.258
+      },
+      {
+        "cor": "#213A67",
+        "peso": 0.222
+      },
+      {
+        "cor": "#0A2347",
+        "peso": 0.19
+      },
+      {
+        "cor": "#5C6C95",
+        "peso": 0.134
+      },
+      {
+        "cor": "#C0C6D5",
+        "peso": 0.116
+      },
+      {
+        "cor": "#021B3D",
+        "peso": 0.08
+      }
+    ]
+  },
+  {
+    "arquivo": "2026_festa-das-aguas_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.621,
+    "contraste": 0.362,
+    "saturacao": 0.363,
+    "temperatura": -0.117,
+    "grao": 6.09,
+    "profundidade_fundo": 76.4,
+    "vinheta": 0.007,
+    "tom": "médio",
+    "clima_cor": "frio",
+    "dominantes": [
+      {
+        "cor": "#FBF1F0",
+        "peso": 0.292
+      },
+      {
+        "cor": "#09273F",
+        "peso": 0.249
+      },
+      {
+        "cor": "#FCF6F5",
+        "peso": 0.197
+      },
+      {
+        "cor": "#2E5980",
+        "peso": 0.142
+      },
+      {
+        "cor": "#5D8EB2",
+        "peso": 0.096
+      },
+      {
+        "cor": "#F5F0F0",
+        "peso": 0.025
+      }
+    ]
+  },
+  {
+    "arquivo": "2026_um-ato-de-amor_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.345,
+    "contraste": 0.317,
+    "saturacao": 0.626,
+    "temperatura": 0.303,
+    "grao": 8.69,
+    "profundidade_fundo": 36.5,
+    "vinheta": 0.27,
+    "tom": "escuro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#9F001C",
+        "peso": 0.26
+      },
+      {
+        "cor": "#E3DEE0",
+        "peso": 0.248
+      },
+      {
+        "cor": "#633F47",
+        "peso": 0.158
+      },
+      {
+        "cor": "#A7001F",
+        "peso": 0.141
+      },
+      {
+        "cor": "#B20025",
+        "peso": 0.139
+      },
+      {
+        "cor": "#850016",
+        "peso": 0.054
+      }
+    ]
+  },
+  {
+    "arquivo": "ministerio-70x40.psd",
+    "w": 8267,
+    "h": 4724,
+    "formato": "LED/paisagem",
+    "luminancia": 0.986,
+    "contraste": 0.069,
+    "saturacao": 0.024,
+    "temperatura": 0.023,
+    "grao": 0.25,
+    "profundidade_fundo": 8.3,
+    "vinheta": -0.019,
+    "tom": "claro",
+    "clima_cor": "neutro",
+    "dominantes": [
+      {
+        "cor": "#FFFFFF",
+        "peso": 0.869
+      },
+      {
+        "cor": "#FFEEE2",
+        "peso": 0.076
+      },
+      {
+        "cor": "#FFEEE1",
+        "peso": 0.016
+      },
+      {
+        "cor": "#F59778",
+        "peso": 0.015
+      },
+      {
+        "cor": "#FFF7F1",
+        "peso": 0.014
+      },
+      {
+        "cor": "#FFFFFE",
+        "peso": 0.01
+      }
+    ],
+    "psd_tamanho": [
+      8267,
+      4724
+    ],
+    "camadas": [
+      {
+        "nome": "Prancheta 1",
+        "tipo": "artboard",
+        "w": 8267,
+        "h": 4724,
+        "visivel": true,
+        "blend": "normal"
+      }
+    ],
+    "fundos_exportados": []
+  },
+  {
+    "arquivo": "molde-live.psd",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.726,
+    "contraste": 0.437,
+    "saturacao": 0.013,
+    "temperatura": 0.01,
+    "grao": 2.07,
+    "profundidade_fundo": 73.5,
+    "vinheta": 0.995,
+    "tom": "claro",
+    "clima_cor": "neutro",
+    "dominantes": [
+      {
+        "cor": "#FFFFFF",
+        "peso": 0.699
+      },
+      {
+        "cor": "#000000",
+        "peso": 0.251
+      },
+      {
+        "cor": "#AD8378",
+        "peso": 0.023
+      },
+      {
+        "cor": "#020000",
+        "peso": 0.012
+      },
+      {
+        "cor": "#FFFFFC",
+        "peso": 0.01
+      },
+      {
+        "cor": "#F9FFFF",
+        "peso": 0.004
+      }
+    ],
+    "psd_tamanho": [
+      1920,
+      1080
+    ],
+    "camadas": [
+      {
+        "nome": "-V1",
+        "tipo": "artboard",
+        "w": 1920,
+        "h": 1080,
+        "visivel": true,
+        "blend": "normal"
+      }
+    ],
+    "fundos_exportados": []
+  }
+]

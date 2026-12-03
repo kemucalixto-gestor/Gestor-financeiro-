@@ -1,0 +1,794 @@
+[
+  {
+    "arquivo": "2022-03_manha-com-deus_STORIES.png",
+    "w": 1080,
+    "h": 1920,
+    "formato": "stories",
+    "luminancia": 0.224,
+    "contraste": 0.17,
+    "saturacao": 0.726,
+    "temperatura": 0.305,
+    "grao": 4.72,
+    "profundidade_fundo": 28.6,
+    "vinheta": 0.199,
+    "tom": "escuro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#3C0D0E",
+        "peso": 0.263
+      },
+      {
+        "cor": "#560E15",
+        "peso": 0.223
+      },
+      {
+        "cor": "#672128",
+        "peso": 0.151
+      },
+      {
+        "cor": "#E28563",
+        "peso": 0.13
+      },
+      {
+        "cor": "#922425",
+        "peso": 0.13
+      },
+      {
+        "cor": "#A04241",
+        "peso": 0.103
+      }
+    ],
+    "ano": "2022",
+    "mes": "03",
+    "serie": "manha-com-deus"
+  },
+  {
+    "arquivo": "2022-03_vigilia-ignicao_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.384,
+    "contraste": 0.213,
+    "saturacao": 0.288,
+    "temperatura": 0.126,
+    "grao": 4.15,
+    "profundidade_fundo": 33.0,
+    "vinheta": 0.337,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#41312F",
+        "peso": 0.218
+      },
+      {
+        "cor": "#513935",
+        "peso": 0.204
+      },
+      {
+        "cor": "#80564F",
+        "peso": 0.186
+      },
+      {
+        "cor": "#A1807D",
+        "peso": 0.166
+      },
+      {
+        "cor": "#6D3C33",
+        "peso": 0.119
+      },
+      {
+        "cor": "#D9D7D7",
+        "peso": 0.106
+      }
+    ],
+    "ano": "2022",
+    "mes": "03",
+    "serie": "vigilia-ignicao"
+  },
+  {
+    "arquivo": "2022-07_julho-profetico-marcio_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.261,
+    "contraste": 0.235,
+    "saturacao": 0.159,
+    "temperatura": -0.023,
+    "grao": 4.83,
+    "profundidade_fundo": 25.6,
+    "vinheta": 0.164,
+    "tom": "escuro",
+    "clima_cor": "neutro",
+    "dominantes": [
+      {
+        "cor": "#2F2B36",
+        "peso": 0.284
+      },
+      {
+        "cor": "#3F3947",
+        "peso": 0.194
+      },
+      {
+        "cor": "#37313E",
+        "peso": 0.158
+      },
+      {
+        "cor": "#322C3B",
+        "peso": 0.139
+      },
+      {
+        "cor": "#1F1C22",
+        "peso": 0.119
+      },
+      {
+        "cor": "#C8C6CA",
+        "peso": 0.106
+      }
+    ],
+    "ano": "2022",
+    "mes": "07",
+    "serie": "julho-profetico-marcio"
+  },
+  {
+    "arquivo": "2022-12_projetando-2023_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.485,
+    "contraste": 0.246,
+    "saturacao": 0.188,
+    "temperatura": 0.086,
+    "grao": 6.2,
+    "profundidade_fundo": 39.0,
+    "vinheta": 0.004,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#525152",
+        "peso": 0.192
+      },
+      {
+        "cor": "#675C57",
+        "peso": 0.184
+      },
+      {
+        "cor": "#323338",
+        "peso": 0.171
+      },
+      {
+        "cor": "#D6C09F",
+        "peso": 0.171
+      },
+      {
+        "cor": "#9A8976",
+        "peso": 0.162
+      },
+      {
+        "cor": "#F1E3C7",
+        "peso": 0.121
+      }
+    ],
+    "ano": "2022",
+    "mes": "12",
+    "serie": "projetando-2023"
+  },
+  {
+    "arquivo": "2023-02_conferencia-mulheres-sonhos_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.789,
+    "contraste": 0.25,
+    "saturacao": 0.158,
+    "temperatura": 0.118,
+    "grao": 5.16,
+    "profundidade_fundo": 36.1,
+    "vinheta": -0.363,
+    "tom": "claro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#7C5A53",
+        "peso": 0.208
+      },
+      {
+        "cor": "#F9EEDF",
+        "peso": 0.193
+      },
+      {
+        "cor": "#FBF3E7",
+        "peso": 0.182
+      },
+      {
+        "cor": "#F6E4D3",
+        "peso": 0.17
+      },
+      {
+        "cor": "#FBF7EF",
+        "peso": 0.132
+      },
+      {
+        "cor": "#E5C8B8",
+        "peso": 0.115
+      }
+    ],
+    "ano": "2023",
+    "mes": "02",
+    "serie": "conferencia-mulheres-sonhos"
+  },
+  {
+    "arquivo": "2023-03_culto-de-manha-logo_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.791,
+    "contraste": 0.296,
+    "saturacao": 0.057,
+    "temperatura": 0.023,
+    "grao": 6.15,
+    "profundidade_fundo": 33.8,
+    "vinheta": -0.306,
+    "tom": "claro",
+    "clima_cor": "neutro",
+    "dominantes": [
+      {
+        "cor": "#F1EDE8",
+        "peso": 0.233
+      },
+      {
+        "cor": "#ECE9E4",
+        "peso": 0.182
+      },
+      {
+        "cor": "#ECEDE7",
+        "peso": 0.171
+      },
+      {
+        "cor": "#4A4947",
+        "peso": 0.164
+      },
+      {
+        "cor": "#EEEEE8",
+        "peso": 0.146
+      },
+      {
+        "cor": "#EFF0E8",
+        "peso": 0.105
+      }
+    ],
+    "ano": "2023",
+    "mes": "03",
+    "serie": "culto-de-manha-logo"
+  },
+  {
+    "arquivo": "2023-06_conferencia-atraidos_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.32,
+    "contraste": 0.219,
+    "saturacao": 0.281,
+    "temperatura": 0.205,
+    "grao": 8.99,
+    "profundidade_fundo": 23.3,
+    "vinheta": -0.037,
+    "tom": "escuro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#171718",
+        "peso": 0.399
+      },
+      {
+        "cor": "#EE391A",
+        "peso": 0.244
+      },
+      {
+        "cor": "#C0BEBE",
+        "peso": 0.125
+      },
+      {
+        "cor": "#847C7B",
+        "peso": 0.12
+      },
+      {
+        "cor": "#6A443E",
+        "peso": 0.097
+      },
+      {
+        "cor": "#67281F",
+        "peso": 0.014
+      }
+    ],
+    "ano": "2023",
+    "mes": "06",
+    "serie": "conferencia-atraidos"
+  },
+  {
+    "arquivo": "2023-10_quartas-profeticas_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.286,
+    "contraste": 0.219,
+    "saturacao": 0.353,
+    "temperatura": -0.081,
+    "grao": 6.27,
+    "profundidade_fundo": 31.6,
+    "vinheta": 0.285,
+    "tom": "escuro",
+    "clima_cor": "frio",
+    "dominantes": [
+      {
+        "cor": "#0C1415",
+        "peso": 0.2
+      },
+      {
+        "cor": "#3D5155",
+        "peso": 0.193
+      },
+      {
+        "cor": "#172326",
+        "peso": 0.173
+      },
+      {
+        "cor": "#243034",
+        "peso": 0.167
+      },
+      {
+        "cor": "#6C8184",
+        "peso": 0.156
+      },
+      {
+        "cor": "#8EC4B9",
+        "peso": 0.111
+      }
+    ],
+    "ano": "2023",
+    "mes": "10",
+    "serie": "quartas-profeticas"
+  },
+  {
+    "arquivo": "2024-12_manha-com-deus-dez_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.575,
+    "contraste": 0.26,
+    "saturacao": 0.419,
+    "temperatura": 0.266,
+    "grao": 5.78,
+    "profundidade_fundo": 50.3,
+    "vinheta": 0.114,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#593226",
+        "peso": 0.242
+      },
+      {
+        "cor": "#EFD3A9",
+        "peso": 0.196
+      },
+      {
+        "cor": "#D7B087",
+        "peso": 0.168
+      },
+      {
+        "cor": "#B47A4E",
+        "peso": 0.143
+      },
+      {
+        "cor": "#805E47",
+        "peso": 0.127
+      },
+      {
+        "cor": "#FAEDC8",
+        "peso": 0.125
+      }
+    ],
+    "ano": "2024",
+    "mes": "12",
+    "serie": "manha-com-deus-dez"
+  },
+  {
+    "arquivo": "2024-12_ministerio-do-amor-logo_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.433,
+    "contraste": 0.213,
+    "saturacao": 0.43,
+    "temperatura": 0.182,
+    "grao": 0.85,
+    "profundidade_fundo": 46.7,
+    "vinheta": 0.549,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#2B3B2A",
+        "peso": 0.221
+      },
+      {
+        "cor": "#3B5337",
+        "peso": 0.209
+      },
+      {
+        "cor": "#C4974A",
+        "peso": 0.188
+      },
+      {
+        "cor": "#7E7A41",
+        "peso": 0.187
+      },
+      {
+        "cor": "#5D552E",
+        "peso": 0.105
+      },
+      {
+        "cor": "#F0D5AA",
+        "peso": 0.09
+      }
+    ],
+    "ano": "2024",
+    "mes": "12",
+    "serie": "ministerio-do-amor-logo"
+  },
+  {
+    "arquivo": "2025-03_conferencia-raizes-profundas_STORIES.png",
+    "w": 1080,
+    "h": 1920,
+    "formato": "stories",
+    "luminancia": 0.377,
+    "contraste": 0.33,
+    "saturacao": 0.253,
+    "temperatura": 0.084,
+    "grao": 9.42,
+    "profundidade_fundo": 45.8,
+    "vinheta": 0.055,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#16171A",
+        "peso": 0.329
+      },
+      {
+        "cor": "#B0E249",
+        "peso": 0.226
+      },
+      {
+        "cor": "#1C1E1F",
+        "peso": 0.204
+      },
+      {
+        "cor": "#343838",
+        "peso": 0.087
+      },
+      {
+        "cor": "#93A087",
+        "peso": 0.082
+      },
+      {
+        "cor": "#D4F490",
+        "peso": 0.071
+      }
+    ],
+    "ano": "2025",
+    "mes": "03",
+    "serie": "conferencia-raizes-profundas"
+  },
+  {
+    "arquivo": "2025-03_quartas-profeticas-abr_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.262,
+    "contraste": 0.273,
+    "saturacao": 0.372,
+    "temperatura": 0.013,
+    "grao": 8.41,
+    "profundidade_fundo": 35.7,
+    "vinheta": 0.301,
+    "tom": "escuro",
+    "clima_cor": "neutro",
+    "dominantes": [
+      {
+        "cor": "#1A121C",
+        "peso": 0.236
+      },
+      {
+        "cor": "#120D0E",
+        "peso": 0.234
+      },
+      {
+        "cor": "#946C77",
+        "peso": 0.157
+      },
+      {
+        "cor": "#4A2F47",
+        "peso": 0.152
+      },
+      {
+        "cor": "#E9DCD7",
+        "peso": 0.12
+      },
+      {
+        "cor": "#31134C",
+        "peso": 0.101
+      }
+    ],
+    "ano": "2025",
+    "mes": "03",
+    "serie": "quartas-profeticas-abr"
+  },
+  {
+    "arquivo": "2025-04_conferencia-sonhos-ju-mendes_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.705,
+    "contraste": 0.276,
+    "saturacao": 0.378,
+    "temperatura": 0.273,
+    "grao": 2.46,
+    "profundidade_fundo": 57.8,
+    "vinheta": -0.192,
+    "tom": "claro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#7D3A1E",
+        "peso": 0.233
+      },
+      {
+        "cor": "#FCEEE0",
+        "peso": 0.204
+      },
+      {
+        "cor": "#FCE5D3",
+        "peso": 0.194
+      },
+      {
+        "cor": "#EB8864",
+        "peso": 0.171
+      },
+      {
+        "cor": "#FDF2E4",
+        "peso": 0.131
+      },
+      {
+        "cor": "#F8B494",
+        "peso": 0.068
+      }
+    ],
+    "ano": "2025",
+    "mes": "04",
+    "serie": "conferencia-sonhos-ju-mendes"
+  },
+  {
+    "arquivo": "2025-05_jantar-namorados_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.38,
+    "contraste": 0.212,
+    "saturacao": 0.64,
+    "temperatura": 0.415,
+    "grao": 5.06,
+    "profundidade_fundo": 27.4,
+    "vinheta": -0.045,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#D34A49",
+        "peso": 0.248
+      },
+      {
+        "cor": "#6B161C",
+        "peso": 0.23
+      },
+      {
+        "cor": "#9D2026",
+        "peso": 0.156
+      },
+      {
+        "cor": "#BD3235",
+        "peso": 0.142
+      },
+      {
+        "cor": "#E6CBB2",
+        "peso": 0.123
+      },
+      {
+        "cor": "#CF7868",
+        "peso": 0.101
+      }
+    ],
+    "ano": "2025",
+    "mes": "05",
+    "serie": "jantar-namorados"
+  },
+  {
+    "arquivo": "2025-05_workshop-homens_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.38,
+    "contraste": 0.283,
+    "saturacao": 0.295,
+    "temperatura": -0.083,
+    "grao": 7.25,
+    "profundidade_fundo": 39.5,
+    "vinheta": 0.222,
+    "tom": "médio",
+    "clima_cor": "frio",
+    "dominantes": [
+      {
+        "cor": "#2B3136",
+        "peso": 0.211
+      },
+      {
+        "cor": "#252321",
+        "peso": 0.178
+      },
+      {
+        "cor": "#4A6A77",
+        "peso": 0.17
+      },
+      {
+        "cor": "#222321",
+        "peso": 0.162
+      },
+      {
+        "cor": "#F1E9EC",
+        "peso": 0.149
+      },
+      {
+        "cor": "#81BFCC",
+        "peso": 0.131
+      }
+    ],
+    "ano": "2025",
+    "mes": "05",
+    "serie": "workshop-homens"
+  },
+  {
+    "arquivo": "2026-04_acao-com-amor_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.657,
+    "contraste": 0.29,
+    "saturacao": 0.39,
+    "temperatura": 0.285,
+    "grao": 6.11,
+    "profundidade_fundo": 39.9,
+    "vinheta": -0.051,
+    "tom": "claro",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#981B22",
+        "peso": 0.226
+      },
+      {
+        "cor": "#FEE3E0",
+        "peso": 0.209
+      },
+      {
+        "cor": "#FDD2CB",
+        "peso": 0.162
+      },
+      {
+        "cor": "#F5AAA2",
+        "peso": 0.15
+      },
+      {
+        "cor": "#DD716D",
+        "peso": 0.132
+      },
+      {
+        "cor": "#FFE8E5",
+        "peso": 0.121
+      }
+    ],
+    "ano": "2026",
+    "mes": "04",
+    "serie": "acao-com-amor"
+  },
+  {
+    "arquivo": "2026-04_bazar-amor-premium_LED.png",
+    "w": 1920,
+    "h": 1080,
+    "formato": "LED/paisagem",
+    "luminancia": 0.452,
+    "contraste": 0.229,
+    "saturacao": 0.54,
+    "temperatura": 0.291,
+    "grao": 5.54,
+    "profundidade_fundo": 32.1,
+    "vinheta": 0.165,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#77472A",
+        "peso": 0.297
+      },
+      {
+        "cor": "#9E6A48",
+        "peso": 0.249
+      },
+      {
+        "cor": "#FAE3D1",
+        "peso": 0.15
+      },
+      {
+        "cor": "#844F2E",
+        "peso": 0.132
+      },
+      {
+        "cor": "#5B341C",
+        "peso": 0.094
+      },
+      {
+        "cor": "#D5A27D",
+        "peso": 0.078
+      }
+    ],
+    "ano": "2026",
+    "mes": "04",
+    "serie": "bazar-amor-premium"
+  },
+  {
+    "arquivo": "2026-04_conferencia-sonhos-contador_STORIES.png",
+    "w": 1080,
+    "h": 1920,
+    "formato": "stories",
+    "luminancia": 0.371,
+    "contraste": 0.202,
+    "saturacao": 0.706,
+    "temperatura": 0.329,
+    "grao": 3.06,
+    "profundidade_fundo": 36.0,
+    "vinheta": 0.188,
+    "tom": "médio",
+    "clima_cor": "quente",
+    "dominantes": [
+      {
+        "cor": "#532702",
+        "peso": 0.248
+      },
+      {
+        "cor": "#B57F5B",
+        "peso": 0.207
+      },
+      {
+        "cor": "#8D5934",
+        "peso": 0.177
+      },
+      {
+        "cor": "#764016",
+        "peso": 0.176
+      },
+      {
+        "cor": "#66350D",
+        "peso": 0.123
+      },
+      {
+        "cor": "#E0C0A8",
+        "peso": 0.07
+      }
+    ],
+    "ano": "2026",
+    "mes": "04",
+    "serie": "conferencia-sonhos-contador"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "modelo": "celebracao",
+  "topo": "CIDADE DO AMOR",
+  "titulo_linha1": "Culto de",
+  "titulo": "*C*elebração",
+  "ministrante_titulo": "Pr.",
+  "ministrante_nome": "Fábio Lima",
+  "data": "2026-12-06",
+  "horario": "18H",
+  "endereco_l1": "Av. Goiás, Qd. 38, Lt. 18/20 · Setor Urias Magalhães",
+  "endereco_l2": "Goiânia-GO",
+  "foto_url": "COLOQUE/AQUI/a-foto-recortada.png",
+  "cores": { "vinho": "#5E1712", "vermelho": "#C23B22", "laranja": "#E8590C", "pessego": "#FFC9A3", "escuro": "#1A1210", "texto": "#FFF4EC" }
+}

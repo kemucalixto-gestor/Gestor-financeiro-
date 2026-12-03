@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- Modelo "celebracao" — disposição D2 (pessoa + título) no estilo da casa:
+     gradiente granulado vinho→laranja→pêssego, linhas guilhoché, brilhos, título serifado com letra de destaque em itálico
+     sobrepondo a base da foto, linha de info com ✸, logo (só símbolo) tingida na base.
+     Campos: titulo_linha1 ("CULTO DE"), titulo (aceita *X* para itálico de destaque), ministrante_titulo, ministrante_nome,
+     dia_semana, dia, mes, horario, endereco_l1, endereco_l2, foto_url, cores.* -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:{{cores.vinho}};--vermelho:{{cores.vermelho}};--laranja:{{cores.laranja}};--pessego:{{cores.pessego}};--escuro:{{cores.escuro}};--texto:{{cores.texto}};--W:{{W}}px;--H:{{H}}px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:var(--W);height:var(--H);overflow:hidden;background:var(--vinho);color:var(--texto);font-family:'Montserrat',sans-serif;position:relative}
+/* fundo granulado em 3 camadas de cor */
+.bg{position:absolute;inset:0;background:
+  radial-gradient(60% 45% at 78% 18%,color-mix(in srgb,var(--pessego) 85%,transparent) 0%,transparent 70%),
+  radial-gradient(70% 55% at 20% 85%,color-mix(in srgb,var(--laranja) 70%,transparent) 0%,transparent 75%),
+  linear-gradient(170deg,var(--vermelho) 0%,var(--vinho) 45%,var(--escuro) 100%)}
+.guilloche{position:absolute;inset:0;width:100%;height:100%;opacity:.22;mix-blend-mode:screen}
+.grain{position:absolute;inset:0;opacity:.16;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.halo{position:absolute;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--pessego) 75%,transparent) 0%,color-mix(in srgb,var(--laranja) 35%,transparent) 40%,transparent 70%);filter:blur(30px)}
+.brilho{position:absolute;width:var(--s);height:var(--s);background:var(--texto);opacity:.9;
+  clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);filter:drop-shadow(0 0 10px var(--pessego))}
+/* foto */
+.fotowrap{position:absolute}
+.fotowrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;
+  filter:saturate(.95) contrast(1.04) drop-shadow(0 0 2px color-mix(in srgb,var(--pessego) 70%,transparent)) drop-shadow(0 40px 60px rgba(0,0,0,.45));
+  -webkit-mask-image:linear-gradient(to top,transparent 0%,#000 22%);mask-image:linear-gradient(to top,transparent 0%,#000 var(--fade,22%))}
+.fotowrap .tint{position:absolute;inset:0;background:linear-gradient(200deg,var(--pessego),var(--laranja));mix-blend-mode:soft-light;opacity:.35;
+  -webkit-mask:url('{{foto_url}}') bottom/contain no-repeat;mask:url('{{foto_url}}') bottom/contain no-repeat}
+.base{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(to top,var(--escuro) 0%,color-mix(in srgb,var(--escuro) 70%,transparent) 45%,transparent 100%)}
+/* textos */
+.conteudo{position:absolute;display:flex;flex-direction:column}
+.conteudo>*{width:max-content;max-width:100%;white-space:nowrap}
+.endereco{white-space:normal!important}
+.sobre{font-weight:600;letter-spacing:.42em;text-transform:uppercase;padding-left:.42em}
+.titulo{font-family:'Playfair Display',serif;font-weight:800;line-height:.9;letter-spacing:-.02em;
+  text-shadow:0 6px 40px rgba(0,0,0,.35)}
+.titulo span{font-style:italic;font-weight:600;color:var(--pessego);letter-spacing:-.04em;padding-right:.02em}
+.ministrante{font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.ministrante b{font-weight:500;opacity:.8;margin-right:.35em}
+.info{display:inline-flex;white-space:nowrap;align-items:center;gap:.55em;font-weight:800;letter-spacing:.08em;border:2px solid color-mix(in srgb,var(--texto) 75%,transparent);border-radius:999px;padding:.38em 1.05em}
+.info i{font-style:normal;color:var(--pessego);font-weight:600}
+.endereco{font-weight:500;letter-spacing:.04em;opacity:.85;line-height:1.35}
+.logo{position:absolute;aspect-ratio:1;background:linear-gradient(135deg,var(--texto),var(--pessego));opacity:.95;
+  -webkit-mask:url('{{logo_url}}') center/contain no-repeat;mask:url('{{logo_url}}') center/contain no-repeat}
+
+/* ===== STORIES 1080x1920 — margem 250/340/64 ===== */
+body.stories .halo{width:1100px;height:1100px;left:-10px;top:330px}
+body.stories .fotowrap{left:140px;width:800px;top:300px;height:1040px;--fade:50%}
+body.stories .base{height:1000px}
+body.stories .conteudo{left:64px;right:64px;top:1010px;align-items:center;text-align:center}
+body.stories .conteudo>*{margin-left:auto;margin-right:auto}
+body.stories .sobre{font-size:38px;margin-bottom:6px;text-shadow:0 2px 6px rgba(0,0,0,.7),0 0 28px rgba(26,18,16,.9)}
+body.stories .titulo{font-size:168px}
+body.stories .ministrante{font-size:30px;margin-top:26px}
+body.stories .info{font-size:40px;margin-top:30px}
+body.stories .endereco{font-size:24px;margin-top:20px;text-align:center}
+body.stories .logo{width:72px;left:calc(50% - 36px);top:1500px}
+body.stories .topo{position:absolute;top:268px;left:64px;right:64px;text-align:center;font-weight:600;font-size:24px;letter-spacing:.38em;opacity:.8}
+/* ===== FEED 1080x1350 — margem 64/64/100 ===== */
+body.feed .halo{width:900px;height:900px;left:330px;top:40px}
+body.feed .fotowrap{left:430px;width:620px;top:70px;height:1000px}
+body.feed .base{height:700px}
+body.feed .conteudo{left:100px;right:100px;top:820px}
+body.feed .sobre{font-size:30px;margin-bottom:4px}
+body.feed .titulo{font-size:150px}
+body.feed .ministrante{font-size:26px;margin-top:20px}
+body.feed .info{font-size:34px;margin-top:22px}
+body.feed .endereco{font-size:20px;margin-top:14px}
+body.feed .logo{width:72px;right:100px;top:1150px}
+body.feed .topo{display:none}
+/* ===== LED 1920x1080 — margem 54/54/96, sem endereço ===== */
+body.led .halo{width:1100px;height:1100px;left:-60px;top:40px}
+body.led .fotowrap{left:120px;width:760px;top:40px;height:1040px}
+body.led .base{height:380px}
+body.led .conteudo{left:900px;right:96px;top:250px;align-items:flex-start}
+body.led .sobre{font-size:54px;margin-bottom:4px}
+body.led .titulo{font-size:180px}
+body.led .ministrante{font-size:44px;margin-top:34px}
+body.led .info{font-size:60px;margin-top:40px}
+body.led .endereco{display:none}
+body.led .logo{width:80px;right:96px;bottom:70px}
+body.led .topo{display:none}
+</style></head>
+<body class="{{formato}}">
+<div class="bg"></div>
+<svg class="guilloche" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <g fill="none" stroke="#FFE3CF" stroke-width="1.2">
+    <ellipse cx="500" cy="420" rx="620" ry="180" transform="rotate(-14 500 420)"/>
+    <ellipse cx="500" cy="430" rx="600" ry="160" transform="rotate(-12 500 430)"/>
+    <ellipse cx="500" cy="440" rx="580" ry="140" transform="rotate(-10 500 440)"/>
+    <ellipse cx="520" cy="600" rx="640" ry="210" transform="rotate(10 520 600)"/>
+    <ellipse cx="520" cy="610" rx="620" ry="190" transform="rotate(12 520 610)"/>
+  </g>
+</svg>
+<div class="halo"></div>
+<div class="grain"></div>
+{{#foto_url}}<div class="fotowrap"><img src="{{foto_url}}"><div class="tint"></div></div>{{/foto_url}}
+<div class="base"></div>
+<div class="brilho" style="--s:46px;left:14%;top:16%"></div>
+<div class="brilho" style="--s:26px;left:22%;top:23%;opacity:.7"></div>
+<div class="brilho" style="--s:60px;right:9%;top:12%"></div>
+<div class="brilho" style="--s:22px;right:16%;top:20%;opacity:.6"></div>
+<div class="brilho" style="--s:34px;right:6%;top:52%;opacity:.75"></div>
+<div class="topo">{{topo}}</div>
+<div class="conteudo">
+  <div class="sobre">{{titulo_linha1}}</div>
+  <h1 class="titulo">{{titulo_html}}</h1>
+  <div class="ministrante"><b>{{ministrante_titulo}}</b>{{ministrante_nome}}</div>
+  <div class="info">{{dia_semana}} <i>✸</i> {{dia}} {{mes}} <i>✸</i> {{horario}}</div>
+  {{#endereco_l1}}<div class="endereco">{{endereco_l1}}<br>{{endereco_l2}}</div>{{/endereco_l1}}
+</div>
+<div class="logo"></div>
+</body></html>

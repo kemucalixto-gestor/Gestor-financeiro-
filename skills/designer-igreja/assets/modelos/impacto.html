@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- Modelo "impacto": foto grande do ministrante à direita, título forte, faixa de destaque.
+     Camadas (de trás para frente): fundo em gradiente → luz atrás do assunto → elementos do acervo → textura/grão → vinheta
+     → foto (recorte suavizado + grading da paleta + rim light) → textos → logo (só símbolo, tingido com a paleta).
+     Placeholders {{...}} preenchidos por scripts/render.mjs. A classe do <body> (feed|stories|led) ajusta o layout. -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:{{cores.fundo}};--superficie:{{cores.superficie}};--destaque:{{cores.destaque}};--texto:{{cores.texto}};--apoio:{{cores.apoio}};--W:{{W}}px;--H:{{H}}px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:var(--W);height:var(--H);overflow:hidden;background:var(--fundo);color:var(--texto);font-family:'Inter',sans-serif;position:relative}
+/* --- fundo: nunca chapado --- */
+.bg{position:absolute;inset:0;background:linear-gradient(160deg,var(--superficie) 0%,var(--fundo) 55%,var(--fundo) 100%)}
+.bgimg{position:absolute;inset:0;background:url('{{fundo_url}}') center/cover;opacity:.4;mix-blend-mode:luminosity}
+.luz{position:absolute;width:90%;aspect-ratio:1;right:-25%;top:12%;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--destaque) 55%,transparent) 0%,transparent 62%);filter:blur(40px);opacity:.55}
+.elemento{position:absolute;pointer-events:none}
+.grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vinheta{position:absolute;inset:0;background:radial-gradient(ellipse at 55% 45%,transparent 45%,rgba(0,0,0,.55) 100%)}
+/* --- foto: recorte suave + integração --- */
+.fotowrap{position:absolute;bottom:0;right:-4%;height:74%;aspect-ratio:3/4}
+.fotowrap img,.fotowrap .tint{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
+.fotowrap img{filter:drop-shadow(0 0 3px color-mix(in srgb,var(--destaque) 60%,transparent)) drop-shadow(0 30px 50px rgba(0,0,0,.5));
+  -webkit-mask-image:linear-gradient(to top,transparent 0%,#000 18%);mask-image:linear-gradient(to top,transparent 0%,#000 18%)}
+.fotowrap .tint{background:var(--destaque);mix-blend-mode:soft-light;opacity:.28;
+  -webkit-mask:url('{{foto_url}}') bottom/contain no-repeat;mask:url('{{foto_url}}') bottom/contain no-repeat}
+/* --- textos --- */
+.conteudo{position:absolute;display:flex;flex-direction:column;gap:calc(var(--H)*.018)}
+.conteudo>*{width:max-content;max-width:100%}
+.selo{font-family:'Montserrat';font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--apoio)}
+.titulo{font-family:'Montserrat';font-weight:900;text-transform:uppercase;line-height:1.02;letter-spacing:-.01em}
+.titulo span{color:var(--destaque)}
+.tema{font-weight:400;opacity:.85}
+.ministrante{font-family:'Montserrat';font-weight:800;text-transform:uppercase}
+.ministrante small{display:block;font-size:.5em;font-weight:500;opacity:.7;letter-spacing:.2em}
+.faixa{display:inline-flex;gap:.6em;align-items:center;background:var(--destaque);color:var(--fundo);font-family:'Montserrat';font-weight:800;padding:.35em .7em;width:max-content}
+.local,.chamada{font-weight:600}
+/* --- logo: só o símbolo, tingido com os tons da peça --- */
+.logo{position:absolute;aspect-ratio:1;background:linear-gradient(135deg,var(--destaque),var(--apoio));opacity:.92;
+  -webkit-mask:url('{{logo_url}}') center/contain no-repeat;mask:url('{{logo_url}}') center/contain no-repeat;
+  filter:drop-shadow(0 0 12px rgba(0,0,0,.35))}
+.logo.sem{background:none;-webkit-mask:none;mask:none;border:3px dashed var(--apoio);border-radius:50%;opacity:.6}
+.logo.centro{left:50%;transform:translateX(-50%)}
+/* FEED 1080x1350 */
+body.feed .conteudo{left:100px;top:90px;width:58%}
+body.feed .selo{font-size:26px} body.feed .titulo{font-size:118px} body.feed .tema{font-size:30px}
+body.feed .ministrante{font-size:40px;margin-top:20px} body.feed .faixa{font-size:36px}
+body.feed .local,body.feed .chamada{font-size:26px}
+body.feed .logo{width:9%;bottom:72px} body.feed .logo.esquerda{left:100px} body.feed .logo.direita{right:100px}
+/* STORIES 1080x1920 (margem segura: 250 topo, 340 base, 64 laterais) */
+body.stories .conteudo{left:72px;top:270px;width:84%}
+body.stories .selo{font-size:30px} body.stories .titulo{font-size:136px} body.stories .tema{font-size:36px}
+body.stories .ministrante{font-size:46px;margin-top:20px} body.stories .faixa{font-size:42px}
+body.stories .local,body.stories .chamada{font-size:30px}
+body.stories .fotowrap{height:52%;right:-8%;bottom:300px} body.stories .luz{top:40%}
+body.stories .logo{width:10%;bottom:350px} body.stories .logo.esquerda{left:72px} body.stories .logo.direita{right:72px}
+/* LED (paisagem) */
+body.led .conteudo{left:5%;top:9%;width:56%}
+body.led .selo{font-size:calc(var(--H)*.03)} body.led .titulo{font-size:calc(var(--H)*.15)} body.led .tema{font-size:calc(var(--H)*.035)}
+body.led .ministrante{font-size:calc(var(--H)*.06)} body.led .faixa{font-size:calc(var(--H)*.06)}
+body.led .local,body.led .chamada{font-size:calc(var(--H)*.04)}
+body.led .fotowrap{height:94%;right:4%} body.led .luz{width:60%;right:-5%;top:0}
+body.led .logo{height:7%;width:auto;bottom:5%} body.led .logo.esquerda{left:5%} body.led .logo.direita{right:5%}
+body.led .logo.centro{left:50%}
+body.led .grain{display:none}
+</style></head>
+<body class="{{formato}}">
+<div class="bg"></div>{{#fundo_url}}<div class="bgimg"></div>{{/fundo_url}}<div class="luz"></div>
+{{elementos_html}}
+<div class="grain"></div><div class="vinheta"></div>
+{{#foto_url}}<div class="fotowrap"><img src="{{foto_url}}"><div class="tint"></div></div>{{/foto_url}}
+<div class="conteudo">
+  <div class="selo">{{ministerio}} • {{tipo_evento}}</div>
+  <h1 class="titulo">{{titulo_html}}</h1>
+  {{#tema}}<div class="tema">{{tema}}</div>{{/tema}}
+  {{#ministrante_nome}}<div class="ministrante"><small>com</small>{{ministrante_titulo}} {{ministrante_nome}}</div>{{/ministrante_nome}}
+  <div class="faixa">{{data_texto}} <span>•</span> {{horario}}</div>
+  {{#local}}<div class="local">{{local}}</div>{{/local}}
+  {{#chamada}}<div class="chamada">{{chamada}}</div>{{/chamada}}
+</div>
+<div class="logo {{logo_posicao}}{{^logo_url}} sem{{/logo_url}}"></div>
+</body></html>

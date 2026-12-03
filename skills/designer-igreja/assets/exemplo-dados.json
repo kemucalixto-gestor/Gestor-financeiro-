@@ -1,0 +1,37 @@
+{
+  "modelo": "impacto",
+  "igreja": "Cidade do Amor",
+  "ministerio": "Jovens",
+  "tipo_evento": "Conferência",
+  "titulo": "Fogo e *Propósito*",
+  "tema": "Uma noite para recomeçar",
+  "ministrante_titulo": "Pr.",
+  "ministrante_nome": "João Silva",
+  "data": "2026-12-12",
+  "horario": "19H30",
+  "local": "Sede",
+  "chamada": "Traga um amigo",
+  "foto_url": "",
+  "fundo_url": "",
+  "cores": {
+    "fundo": "#141414",
+    "superficie": "#2A1A12",
+    "destaque": "#FF6B2C",
+    "texto": "#F5F1EA",
+    "apoio": "#B8A99A"
+  },
+  "formatos": {
+    "feed": [
+      1080,
+      1350
+    ],
+    "stories": [
+      1080,
+      1920
+    ],
+    "led": [
+      1920,
+      1080
+    ]
+  }
+}

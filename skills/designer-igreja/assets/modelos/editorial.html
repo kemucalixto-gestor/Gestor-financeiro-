@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Modelo "editorial" v3 — construído por MEDIÇÃO de uma inspiração (ficha em references/fidelidade.md, exemplo "Faith in Motion").
+     Sistema de coordenadas: tudo é medido em px da INSPIRAÇÃO (554×740) e convertido para a ÁREA SEGURA de cada formato:
+       left = x0 + (X − 26)·k   top = y0 + (Y − 44)·ky   tamanhos·k      (26,44 = canto da área de conteúdo da inspiração)
+     feed: x0 100, y0 64, k 1.753, ky 1.849 · stories: x0 64, y0 250, k 1.896, ky 2.012 · LED: posições próprias (data-led), mínimos de leitura.
+     data-r="X,Y,L,A" (L/A opcionais; 'E'=sangra até a borda) · data-fs=corpo em px da inspiração · data-led="x,y,l,a" e data-led-fs em px reais.
+     Camadas: fundo esfumado oliva/marrom → manchas desfocadas → grade técnica → arco de luz laranja → foto graduada → rastro de luz NA FRENTE → grão → textos → logo. -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Anton&family=Inter:wght@500;600&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--escuro:{{cores.escuro}};--base:{{cores.base}};--oliva:{{cores.oliva}};--nevoa:{{cores.nevoa}};--laranja:{{cores.laranja}};--luz:{{cores.luz}};--creme:{{cores.creme}};--tinta:{{cores.tinta}};--W:{{W}}px;--H:{{H}}px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:var(--W);height:var(--H);overflow:hidden;background:var(--escuro);color:var(--creme);font-family:'Inter',sans-serif;position:relative}
+.abs{position:absolute}
+/* fundo: palco desfocado, quente-oliva (não preto chapado) */
+.bg{position:absolute;inset:0;background:
+  radial-gradient(60% 45% at 15% 18%,var(--oliva),transparent 75%),
+  radial-gradient(70% 55% at 60% 55%,color-mix(in srgb,var(--base) 90%,transparent),transparent 75%),
+  linear-gradient(180deg,var(--base) 0%,var(--escuro) 100%)}
+.mancha{position:absolute;border-radius:50%;filter:blur(var(--b,40px))}
+.anel{position:absolute;mix-blend-mode:screen;filter:blur(var(--bb));
+  background:radial-gradient(closest-side,transparent 62%,color-mix(in srgb,var(--laranja) 35%,transparent) 70%,var(--laranja) 79%,var(--luz) 85%,var(--laranja) 90%,color-mix(in srgb,var(--laranja) 50%,transparent) 96%,transparent 100%);
+  -webkit-mask-image:var(--m);mask-image:var(--m)}
+.anel.fino{background:radial-gradient(closest-side,transparent 84%,var(--laranja) 90%,var(--luz) 93%,var(--laranja) 96%,transparent 100%)}
+/* grade técnica */
+.ln{position:absolute;background:color-mix(in srgb,var(--creme) 55%,transparent)}
+.circ{position:absolute;border-radius:50%;border:1px solid color-mix(in srgb,var(--creme) 40%,transparent)}
+/* foto */
+.fotowrap{position:absolute}
+.fotowrap img,.fotowrap .tint,.fotowrap .sombra{position:absolute;inset:0;width:100%;height:100%}
+.fotowrap img{filter:brightness(.66) contrast(1.18) saturate(.6) sepia(.22)}
+.fotowrap .tint{mix-blend-mode:soft-light;opacity:.9;background:linear-gradient(105deg,rgba(0,0,0,.55) 0%,transparent 35%,transparent 55%,var(--laranja) 100%);
+  -webkit-mask:url('{{foto_url}}') center/100% 100% no-repeat;mask:url('{{foto_url}}') center/100% 100% no-repeat}
+.fotowrap .sombra{mix-blend-mode:multiply;opacity:.55;background:linear-gradient(180deg,transparent 40%,#2a1c14 100%);
+  -webkit-mask:url('{{foto_url}}') center/100% 100% no-repeat;mask:url('{{foto_url}}') center/100% 100% no-repeat}
+.grain{position:absolute;inset:0;opacity:.24;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vinheta{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(0,0,0,.45) 100%)}
+/* textos */
+.conteudo{position:absolute;inset:0}
+.conteudo>*{position:absolute;white-space:nowrap}
+.rot{font-family:'Inter';font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:color-mix(in srgb,var(--creme) 80%,transparent)}
+.titulo{font-family:var(--tf,'League Gothic'),sans-serif;font-weight:var(--tw,400);text-transform:uppercase;line-height:var(--tlh,.8);letter-spacing:var(--tls,.005em);
+  -webkit-text-stroke:var(--tst,0) currentColor;paint-order:stroke fill}
+.titulo span{transform:scaleX(var(--tsx,1));transform-origin:left top}
+.titulo span{display:block}.titulo .l1{color:var(--creme)}.titulo .l2{color:var(--laranja);margin-top:.055em}
+.sub{font-family:'Inter';font-weight:600;text-transform:uppercase;line-height:1.37;white-space:pre-line!important;color:#F6EEE4}
+.nome{font-family:'Roboto Mono';font-weight:700;letter-spacing:.38em;text-transform:uppercase;color:#F6EEE4}
+.traco{height:1.5px;background:color-mix(in srgb,var(--creme) 80%,transparent)}
+.bloco{background:var(--laranja);color:var(--tinta);font-family:'Roboto Mono';font-weight:500;letter-spacing:.3em;text-transform:uppercase;line-height:1.42;
+  display:flex;flex-direction:column;justify-content:center}
+.rod{font-family:'Roboto Mono';font-weight:700;letter-spacing:.5em;text-transform:uppercase;color:color-mix(in srgb,var(--creme) 75%,transparent)}
+.logo{position:absolute;aspect-ratio:1;background:linear-gradient(135deg,var(--creme),var(--laranja));
+  -webkit-mask:url('{{logo_url}}') center/contain no-repeat;mask:url('{{logo_url}}') center/contain no-repeat}
+body.led .circ{border-width:2px}
+body.led .nome{letter-spacing:.1em} body.led .rot{letter-spacing:.32em}
+</style></head>
+<body class="{{formato}}">
+<div class="bg"></div>
+<!-- manchas desfocadas do palco (inspiração: névoa bege-oliva à esquerda, brasa embaixo) -->
+<div class="mancha" data-r="-80,500,300,190" data-led="-260,700,620,320" style="background:var(--nevoa);opacity:.85;--b:42px"></div>
+<div class="mancha" data-r="-40,420,150,70" data-led="-80,330,360,140" style="background:var(--oliva);opacity:.7;--b:30px"></div>
+<div class="mancha" data-r="150,690,200,90" data-led="500,930,520,200" style="background:var(--laranja);opacity:.45;--b:36px"></div>
+<!-- grade técnica -->
+<div class="ln" data-r="168,50,E,1" data-led="760,92,E,2"></div>
+<div class="ln" data-r="222,-E,1,E" data-led="1000,-E,2,E"></div>
+<div class="ln" data-r="506,-E,1,150" data-led="1790,-E,2,300"></div>
+<div class="ln" data-r="26,420,1,E" data-led="96,560,2,E"></div>
+<div class="ln" data-r="26,466,164,1" data-led="96,588,700,2"></div>
+<div class="ln" data-r="-E,681,226,1" data-led="-E,1000,1000,2"></div>
+<div class="circ" data-r="160,92,380,380" data-led="1060,40,800,800"></div>
+<!-- arco de luz atrás -->
+<div class="anel" data-r="-20,-60,720,860" data-led="560,-300,1500,1500" style="--m:linear-gradient(100deg,transparent 42%,#000 58%)"></div>
+{{#foto_url}}<div class="fotowrap" data-r="{{foto_r}}" data-led="{{foto_led}}"><img src="{{foto_url}}"><div class="tint"></div><div class="sombra"></div></div>{{/foto_url}}
+<!-- rastro de luz NA FRENTE da pessoa (integra a foto) -->
+<div class="anel fino" data-r="60,610,900,560" data-led="700,900,1500,900" style="--m:linear-gradient(180deg,#000 0%,#000 30%,transparent 45%),linear-gradient(90deg,transparent 0%,#000 30%);-webkit-mask-composite:source-in;mask-composite:intersect"></div>
+<div class="grain"></div><div class="vinheta"></div>
+<div class="conteudo">
+  <div class="rot" data-r="26,46" data-fs="8" data-led="96,74" data-led-fs="28">{{rotulo_topo}}</div>
+  <h1 class="titulo" data-largura="{{titulo_largura}}" data-largura-led="{{titulo_largura_led}}" style="--tf:{{titulo_fonte}};--tw:{{titulo_peso}};--tst:{{titulo_traco}};--tsx:{{titulo_escala_x}};--tls:{{titulo_tracking}};--tlh:{{titulo_entrelinha}}" data-r="26,{{titulo_y}}" data-fs="{{titulo_fs}}" data-led="96,150" data-led-fs="{{titulo_fs_led}}"><span class="l1">{{titulo_linha1}}</span><span class="l2">{{titulo_linha2}}</span></h1>
+  {{#subtitulo}}<div class="sub" data-r="26,{{sub_y}}" data-fs="12.4" data-led="-9999,0">{{subtitulo}}</div>{{/subtitulo}}
+  <div class="rot" data-r="38,516" data-fs="8" data-led="110,612" data-led-fs="28">{{rotulo_pregador}}</div>
+  <div class="nome" data-r="38,530" data-fs="12" data-led="110,660" data-led-fs="{{nome_fs_led}}">{{ministrante_titulo}} {{ministrante_nome}}</div>
+  <div class="traco" data-r="38,553,26,1.5" data-led="110,752,90,3"></div>
+  <div class="bloco" data-r="38,568,{{bloco_l}},66" data-fs="12.5" data-led="110,790,{{bloco_l_led}},170" data-led-fs="52" style="padding-left:var(--pad)">
+    <span>{{dia_semana}}, {{dia}} {{mes}}{{#mostrar_ano}} {{ano}}{{/mostrar_ano}}</span><span>{{horario}}</span></div>
+  {{#rodape_esq}}<div class="rod" data-r="52,696" data-fs="7" data-led="-9999,0">{{rodape_esq}}</div>{{/rodape_esq}}
+  {{#rodape_dir}}<div class="rod" data-r="382,696" data-fs="7" data-led="-9999,0">{{rodape_dir}}</div>{{/rodape_dir}}
+</div>
+<div class="logo" data-r="26,688,16,16" data-led="1720,926,90,90"></div>
+<script>
+(() => {
+  const f = document.body.className, W = innerWidth, H = innerHeight;
+  const M = { feed: { x0: 100, y0: 64, k: 1.753, ky: 1.849 }, stories: { x0: 64, y0: 250, k: 1.896, ky: 2.012 } }[f];
+  const led = f === 'led';
+  const kk = led ? 1 : M.k;
+  document.body.style.setProperty('--bw', Math.round((led ? 70 : 34) * (led ? 1 : kk / 1.75)) + 'px');
+  document.body.style.setProperty('--bb', Math.round((led ? 22 : 12) * (led ? 1 : kk / 1.75)) + 'px');
+  document.body.style.setProperty('--bw2', Math.round((led ? 10 : 5) * (led ? 1 : kk / 1.75)) + 'px');
+  document.body.style.setProperty('--bb2', Math.round((led ? 6 : 3) * (led ? 1 : kk / 1.75)) + 'px');
+  for (const e of document.querySelectorAll('[data-r]')) {
+    const spec = (led ? e.dataset.led : e.dataset.r); if (!spec) continue;
+    if (spec.startsWith('-9999')) { e.style.display = 'none'; continue; }
+    const [X, Y, L, A] = spec.split(',');
+    const px = (v, eixo) => led ? +v : (eixo === 'x' ? M.x0 + (v - 26) * M.k : M.y0 + (v - 44) * M.ky);
+    const s = e.style;
+    if (X === '-E') s.left = '0px'; else s.left = px(+X, 'x') + 'px';
+    if (Y === '-E') s.top = '0px'; else s.top = px(+Y, 'y') + 'px';
+    if (L === 'E') s.right = '0px'; else if (L) s.width = (led ? +L : +L * M.k) + 'px';
+    if (A === 'E') s.bottom = '0px'; else if (A) s.height = (led ? +A : +A * (e.classList.contains('ln') || e.classList.contains('traco') ? 1 : M.k)) + 'px';
+    if (e.classList.contains('ln') && !led) { if (L === '1') s.width = '1px'; if (A === '1') s.height = '1px'; }
+    if (e.classList.contains('fotowrap')) { // a foto sempre sangra pela base (nunca mostra onde o recorte termina)
+      const t = parseFloat(s.top), h = parseFloat(s.height), w = parseFloat(s.width), l = parseFloat(s.left);
+      if (t + h < H + 30) { const nh = H + 30 - t, f2 = nh / h; s.height = nh + 'px'; s.width = w * f2 + 'px'; s.left = (l - w * (f2 - 1) * .5) + 'px'; }
+    }
+    const fs = led ? e.dataset.ledFs : (e.dataset.fs && e.dataset.fs * M.k);
+    if (fs) s.fontSize = fs + 'px';
+  }
+  // título com LARGURA-ALVO (px da inspiração): o corpo se ajusta à fonte escolhida, mantendo a proporção da peça
+  const tt = document.querySelector('.titulo'); const alvo = led ? +tt.dataset.larguraLed : (+tt.dataset.largura) * (M ? M.k : 1);
+  if (alvo > 0) document.fonts.ready.then(() => { const sx = parseFloat(getComputedStyle(tt).getPropertyValue('--tsx')) || 1;
+    const w = Math.max(...[...tt.children].map(s => { s.style.display = 'inline-block'; const r = s.getBoundingClientRect().width; s.style.display = 'block'; return r; }));
+    tt.style.fontSize = (parseFloat(getComputedStyle(tt).fontSize) * alvo / w) + 'px'; });
+  document.body.style.setProperty('--pad', led ? '40px' : (12 * M.k) + 'px');
+})();
+</script>
+</body></html>
