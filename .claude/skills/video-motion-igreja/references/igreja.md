@@ -1,6 +1,6 @@
-# Igreja Cidade do Amor / Ministério do Amor — motion, telão e curtas
+# Igreja — specs, identidade, motion e curtas
 
-Projetos no Mac: `/Users/caiofabio/Documents/Igreja Cidade do Amor/` → `video/<projeto>/`, saídas em `video/saida/`, banners em `docs/banners/`, banco de elementos em `docs/pesquisa_banners/banco_elementos/`. Skill irmã: `.claude/skills/design-motion/` (banners/peças).
+Projetos já feitos (referência de estilo): Welcome motion, curta "Esteja Inteiro" + declarações proféticas, Quarta Profética (Jornada Céus Abertos), vinheta Amor News Plantão, Liderança 10/12, Rede de Homens, Ordenação Pastoral / "O Preço da Unção", loop de consagração, Geografia Bíblica 3D.
 
 ## Specs
 - **Telão/painel LED:** 1920×1080 16:9 (reorganizar composição para outras proporções, nunca esticar; previstas 32:9 e 4K). 24 fps em curta cinematográfico; 30 fps em motion (60 só se o LED suportar).
@@ -15,15 +15,8 @@ Nomes: `1_CULTO_boas-vindas_e_filme_FullHD.mp4`, `2_filme_sem_boas-vindas_FullHD
 Drive: Meu Drive → "Vídeos Igreja Cidade do Amor" → subpasta do projeto. **Sempre trazer o link.**
 Testar no telão e nas caixas da igreja antes do culto.
 
-## Áudio para o PA da igreja (regra crítica)
-"No celular ficou muito bom, mas nas caixas da igreja ficou estourando… muito grave… não dá para entender a voz."
-- Alvo **−16 a −18 LUFS**, pico ≤ −1,5 dBTP. **Não usar loudnorm que achata** — ganho fixo + limitador + compressão leve.
-- **Voz:** HPF 120 Hz (2×) · 250 Hz −4 · 1,2 kHz +1,5 · 3 kHz +4 · 5,5 kHz +2,5 · 9 kHz +2,5.
-- **Música:** HPF 45 Hz · shelf 150 Hz −6 dB · −3 dB geral · **−16 dB sob a voz** (−5 nos respiros) · −7 dB quando entra fogo/banda.
-- **SFX:** −14 dB, só os essenciais (vento, pedra, prensa, pingos, derramar, mar). "Sons complementares muito altos… desnecessários."
-- **Master:** HPF 50 Hz · 1 kHz +2 · 3,2 kHz +3 · shelf 6 kHz +3.
-- Música nunca para seca: desce lentamente até a conclusão. Transição de música imperceptível.
-- Deixar música baixa onde a banda vai entrar; seguir tom/BPM da 1ª música do louvor; banda entra no "1" da contagem "3, 2, 1".
+## Áudio
+Receita do PA da igreja, narração e música: ver `voz-e-audio.md`. Testar nas caixas antes do culto.
 
 ## Identidade visual
 - **Logo oficial:** casinha + coração apoiada numa mão (Drive "Ministério do Amor (Logos PNG)" → "Base"). Não confundir com a logo do AMA (mulheres).
@@ -60,13 +53,6 @@ Testar no telão e nas caixas da igreja antes do culto.
 - Termo correto: **"ordenação pastoral"** (não "consagração").
 - Loop de fundo de cerimônia: realista, "não é o centro das atenções", layout envelhecido, versículos trocando.
 
-## Música
-- Música é a fonte principal de emoção ("senti falta da música de fundo").
-- Já usadas com permissão: "Lindo Momento" (Julliany Souza — cantada + playback sincronizadas, cantada forte em "Pôs azeite em minha cabeça"), "Vem Como Labareda de Fogo" (Jefferson & Suellen), "Me Atraiu" (Gabriela Rocha — aviso: Instagram pode silenciar).
-- Regra: só trilha própria, licenciada ou autorizada; SFX CC0/CC BY (Openverse) com `CREDITOS.md`.
-- **Não inserir trechos cantados picados na trilha** ("as inserções das músicas ficou muito ruim").
-- Falas reais de pastores (isoladas com demucs/audio-separator) funcionam bem em vinheta.
-
 ## Processo específico
 - Briefing completo → direção → styleframes → provas de movimento → **rascunho rápido** → motion completo → QA. "Não avance para animação completa antes da validação da direção artística." "Antes de render completo, traga rascunhos."
 - Pode pedir só um trecho para aprovar ("faz só os últimos 25 segundos").
@@ -75,3 +61,8 @@ Testar no telão e nas caixas da igreja antes do culto.
 - Commit/push por versão (cuidado: vídeo grande trava push — usar Drive para os pesados).
 - Às vezes encerra cedo ("Já está bom… não precisa mexer mais") — respeitar.
 - Evitar frases de interação ("Cumprimente quem está ao seu lado").
+
+## Série 3D bíblica (Geografia Bíblica)
+- Blender Cycles **low poly cinematográfico** (primeiro estilo "muito infantilizado" rejeitado), relevo real, claridade levemente maior.
+- Voz Will tom pastoral; fontes Newsreader + Inter Tight; −14 LUFS (redes); capas 9:16 e 3:4 sem "MINISTÉRIO DO AMOR" + `legenda.md`.
+- Caio confere os versículos antes de postar. Custo-alvo ≤ US$ 2/vídeo; GPU na nuvem só com aprovação.
