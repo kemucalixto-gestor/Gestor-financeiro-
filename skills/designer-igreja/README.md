@@ -9,7 +9,4 @@ Ponto de entrada: [`SKILL.md`](SKILL.md).
 Render: `node scripts/render.mjs <dados.json> <saida> [--todos | --formatos stories,led]`.
 O render precisa de Playwright com Chromium instalado.
 
-## O que ficou fora do repositório (público)
-- IDs das pastas do Google Drive, trocados por `<ID_DRIVE>`. Preencha localmente em `references/drive.md`.
-- Imagens de inspiração de terceiros. Use `scripts/ficha_inspiracao.py` com a imagem local.
-- Fotos de pregadores.
+Versão completa: inclui os IDs das pastas do Drive (`references/drive.md`), as anotações de aprendizado e a inspiração de referência usada no modelo `editorial`.

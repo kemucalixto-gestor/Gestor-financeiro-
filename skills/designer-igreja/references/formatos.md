@@ -9,7 +9,7 @@ A skill trabalha com **duas famílias**, que têm destino, tamanho e regras dife
 
 **Pacote final de um evento** = Feed + Stories + LED. Gere só uma família se o pedido disser (ex.: "só pro telão" → LED; "só pro Instagram" → Stories + Feed).
 
-**Ordem de produção (pedido do responsável pela comunicação):** **1º só o FEED** → aprovação → **depois Stories e LED**, derivados do feed aprovado (mesmos textos, tons, elementos e hierarquia). O `render.mjs` gera só o feed por padrão; `--todos` gera o pacote.
+**Ordem de produção (pedido do Caio):** **1º só o FEED** → aprovação → **depois Stories e LED**, derivados do feed aprovado (mesmos textos, tons, elementos e hierarquia). O `render.mjs` gera só o feed por padrão; `--todos` gera o pacote.
 
 **Nomes de saída:**
 - `AAAA-MM-DD_ministerio_evento_stories.png`
